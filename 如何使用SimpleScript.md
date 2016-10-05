@@ -15,6 +15,10 @@
   权限: simplescript.script.remove
 #### delete
   权限: simplescript.script.delete
+#### save
+  权限: simplescript.script.save
+#### edit
+  权限: simplescript.script.edit
 #### view
   权限: simplescript.script.view
 #### reload
