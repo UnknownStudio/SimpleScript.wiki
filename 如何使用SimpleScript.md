@@ -2,8 +2,8 @@
 
 ## 指令与权限
 ### /sscript
-  用于进行脚本的创建、编辑、删除等
-  权限: simplescript.script
+  用于进行脚本的创建、编辑、删除等  
+  权限: simplescript.script  
 #### help
   获取帮助
   权限: simplescript.script.help
@@ -20,8 +20,8 @@
 #### reload
   权限: simplescript.script.reload
 ### /sbinding
-- 用于绑定脚本至方块、物品及其他行为等
-- 权限: simplescript.script.binding
+  用于绑定脚本至方块、物品及其他行为等  
+  权限: simplescript.script.binding  
 #### help
   获取帮助
   权限: simplescript.script.binding.help
