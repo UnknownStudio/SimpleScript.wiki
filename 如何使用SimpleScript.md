@@ -1,6 +1,6 @@
 # SimpleScript
 
-## 指令
+## 指令与权限
 ### /sscript
   用于进行脚本的创建、编辑、删除等
 #### help
