@@ -2,8 +2,8 @@
 
 ## 指令与权限
 ### /sscript
-- 用于进行脚本的创建、编辑、删除等
-- 权限: simplescript.script
+  用于进行脚本的创建、编辑、删除等
+  权限: simplescript.script
 #### help
   获取帮助
   权限: simplescript.script.help
